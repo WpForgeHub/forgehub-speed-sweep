@@ -38,4 +38,4 @@ Zero-bloat database cleanup, frontend script optimizer, post revision limiter, a
 
 - Product Page: https://wpforgehub.com/product/speed-sweep/
 - Documentation: https://wpforgehub.com/docs/
-- Support: support@wpforgehub.com
+- Support: [WPForgeHub Support Portal](https://wpforgehub.com/support/) & [GitHub Issues](https://github.com/WpForgeHub/forgehub-speed-sweep/issues)

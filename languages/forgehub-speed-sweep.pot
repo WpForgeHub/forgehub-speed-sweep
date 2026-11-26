@@ -1,0 +1,35 @@
+# Copyright (C) 2026 WPForgeHub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ForgeHub Speed & DB Sweep 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wpforgehub.com/support/\n"
+"POT-Creation-Date: 2026-11-27 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-27 00:00:00+00:00\n"
+"Last-Translator: WPForgeHub <support@wpforgehub.com>\n"
+"Language-Team: WPForgeHub <support@wpforgehub.com>\n"
+"X-Domain: forgehub-speed-sweep\n"
+
+msgid "ForgeHub Speed & DB Sweep"
+msgstr ""
+
+msgid "Speed & DB Sweep"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Upgrade to Pro"
+msgstr ""
+
+msgid "Database Health & One-Click Sweep"
+msgstr ""
+
+msgid "Run Selected Database Sweep"
+msgstr ""
+
+msgid "Save Speed & Sweep Settings"
+msgstr ""

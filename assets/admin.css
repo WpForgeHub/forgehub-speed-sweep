@@ -1,0 +1,269 @@
+/* ForgeHub Speed & DB Sweep — Admin UI (WCAG 2.1 AA Compliant) */
+
+.wpfh-ss-wrap {
+	max-width: 1020px;
+	margin: 20px 20px 40px 0;
+	color: #0f172a;
+}
+
+.wpfh-ss-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 16px;
+	background: #0f172a;
+	color: #ffffff;
+	padding: 24px 28px;
+	border-radius: 12px;
+	margin-bottom: 20px;
+	border: 1px solid #1e293b;
+}
+
+.wpfh-ss-header h1 {
+	color: #ffffff;
+	margin: 0 0 6px;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.3;
+}
+
+.wpfh-ss-subtitle {
+	margin: 0;
+	color: #cbd5e1;
+	font-size: 13.5px;
+	line-height: 1.5;
+}
+
+.wpfh-ss-header-badges {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-shrink: 0;
+}
+
+.wpfh-ss-pill {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	background: #1e293b;
+	color: #e2e8f0;
+	border: 1px solid #334155;
+}
+
+.wpfh-ss-pill--pro {
+	background: #047857;
+	color: #ffffff;
+	border-color: #059669;
+}
+
+.wpfh-ss-btn {
+	display: inline-block;
+	padding: 9px 16px;
+	border-radius: 8px;
+	font-size: 13px;
+	font-weight: 600;
+	text-decoration: none;
+	line-height: 1.2;
+	border: 0;
+	cursor: pointer;
+}
+
+.wpfh-ss-btn--primary {
+	background: #047857;
+	color: #ffffff;
+}
+
+.wpfh-ss-btn--primary:hover,
+.wpfh-ss-btn--primary:focus {
+	background: #065f46;
+	color: #ffffff;
+}
+
+.wpfh-ss-btn--secondary {
+	background: #1e293b;
+	color: #ffffff;
+}
+
+.wpfh-ss-btn--secondary:hover,
+.wpfh-ss-btn--secondary:focus {
+	background: #0f172a;
+	color: #ffffff;
+}
+
+.wpfh-ss-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 22px 26px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.wpfh-ss-card--locked {
+	background: #f8fafc;
+	border-style: dashed;
+	border-color: #cbd5e1;
+}
+
+.wpfh-ss-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	padding-bottom: 14px;
+	margin-bottom: 16px;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.wpfh-ss-card-head h2 {
+	margin: 0 10px 0 0;
+	font-size: 16px;
+	font-weight: 700;
+	color: #0f172a;
+	display: inline-block;
+}
+
+.wpfh-ss-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.wpfh-ss-badge--ok {
+	background: #d1fae5;
+	color: #065f46;
+}
+
+.wpfh-ss-badge--warn {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.wpfh-ss-badge--error {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.wpfh-ss-metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 14px;
+	margin-bottom: 18px;
+}
+
+.wpfh-ss-metric {
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	padding: 12px 14px;
+}
+
+.wpfh-ss-metric-label {
+	display: block;
+	font-size: 11.5px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #475569;
+	margin-bottom: 4px;
+}
+
+.wpfh-ss-metric strong {
+	font-size: 16px;
+	color: #0f172a;
+}
+
+.wpfh-ss-sweep-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 10px;
+	margin-bottom: 16px;
+}
+
+.wpfh-ss-sweep-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 14px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	font-weight: 500;
+	color: #0f172a;
+	cursor: pointer;
+}
+
+.wpfh-ss-count-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #e2e8f0;
+	color: #0f172a;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.wpfh-ss-action-bar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 14px;
+}
+
+.wpfh-ss-status-text {
+	font-size: 13px;
+	font-weight: 600;
+	color: #065f46;
+}
+
+.wpfh-ss-table th {
+	color: #0f172a;
+	font-weight: 600;
+}
+
+.wpfh-ss-checkbox-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.wpfh-ss-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 500;
+	color: #0f172a;
+}
+
+.wpfh-ss-inline-controls {
+	margin-top: 8px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.wpfh-ss-data-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 12px;
+	font-size: 13px;
+}
+
+.wpfh-ss-data-table th,
+.wpfh-ss-data-table td {
+	text-align: left;
+	padding: 9px 10px;
+	border-bottom: 1px solid #e2e8f0;
+	color: #0f172a;
+}
+
+.wpfh-ss-data-table th {
+	background: #f8fafc;
+	font-weight: 700;
+	color: #334155;
+}

@@ -28,6 +28,14 @@ Zero-bloat database cleanup, frontend script optimizer, post revision limiter, a
 | WP-Cron Event Inspector & Manager (Run / Delete) | — | ✅ |
 | Scheduled Weekly / Monthly Automatic DB Sweep | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Speed & DB Sweep WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-speed-sweep` to `/wp-content/plugins/`.
